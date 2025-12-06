@@ -1,0 +1,97 @@
+* {
+    padding: 0;
+    margin: 0;
+    font-family: 'Times New Roma', Times, serif;
+    color: rgb(255, 255, 255)
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: url("https://usagif.com/wp-content/uploads/gif/outerspace-58.gif"); 
+    background-size: cover;              
+      
+    background-position: center; 
+
+}
+
+.finalizar {
+    display: none;
+}   
+
+.container-quiz {
+    width: 500px;
+    text-align: center;
+    height: 650px;
+    border: solid 3px rgb(151, 26, 182);
+    border-radius: 25px;
+    display: flex ;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    padding: 25px;
+    box-sizing: border-box;
+    box-shadow: 5px 10px 10px rgba(255, 255, 255, 0.75);
+    
+
+}
+
+input[type="radio"] {
+    width: 15px;
+    height: 15px;
+    cursor: pointer;
+    
+}
+
+.enviar, .finalizar {
+    width: 140px;
+    height: 60px;
+    border-radius: 25px;
+    border: solid 1px rgb(151, 26, 182);
+    background:rgb(0, 0, 0);
+    transition: 0.7s;
+    font-size: 1.5rem;
+
+}
+
+label {
+    font-size: 2rem;   
+    cursor: pointer;
+    display: block;
+    margin-bottom: 20px;
+
+}
+
+.container {
+    width: 400px;
+    height: 140px;
+    border: solid 3px rgb(0, 0, 0);
+    border-radius: 25px;
+    display: flex;
+    padding: 25px;
+    box-sizing: border-box;
+    align-items: center;
+    justify-content: center;
+    font-size: 1rem;
+
+}
+
+.enviar:hover{
+    width: 160px;
+    height: 75px;
+    transition: 0.7s;
+    border: solid 2px rgb(180, 11, 223);
+    background:rgb(86, 0, 107);
+    cursor: pointer;
+}
+
+
+.finalizar:hover{
+    width: 160px;
+    height: 75px;
+    transition: 0.7s;
+    border: solid 2px rgb(180, 11, 223);
+    background: rgb(86, 0, 107);
+}

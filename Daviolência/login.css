@@ -1,0 +1,78 @@
+* {
+    padding: 0;
+    margin: 0;
+    font-family: 'Times New Roman', Times, serif;
+    color: white;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: url("https://usagif.com/wp-content/uploads/gif/outerspace-58.gif");
+    background-size: cover;
+    background-position: center;
+}
+
+.container-login {
+    width: 480px;
+    padding: 30px;
+    border-radius: 25px;
+    border: solid 3px rgb(151, 26, 182);
+    background: rgba(0, 0, 0, 0.4);
+    box-shadow: 5px 10px 10px rgba(255, 255, 255, 0.5);
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.container-login h1 {
+    width: 500px;
+    text-align: center;
+    height: 650px;
+    border: solid 3px rgb(151, 26, 182);
+    border-radius: 25px;
+    display: flex ;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    padding: 25px;
+    box-sizing: border-box;
+    box-shadow: 5px 10px 10px rgba(255, 255, 255, 0.75);
+
+}
+
+label {
+    font-size: 1.3rem;
+    margin-bottom: 5px;
+}
+
+input {
+    width: 250px;
+    padding: 12px;
+    border-radius: 15px;
+    border: solid 2px rgb(151, 26, 182);
+    background: rgba(0, 0, 0, 0.5);
+    font-size: 1.2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+button {
+    width: 200px;
+    align-self: center;
+    padding: 15px;
+    font-size: 1.3rem;
+    border-radius: 25px;
+    background: black;
+    border: solid 2px rgb(151, 26, 182);
+    transition: 0.5s;
+}
+
+button:hover {
+    background: rgb(86, 0, 107);
+    border: solid 2px rgb(180, 11, 223);
+    transform: scale(1.05);
+}

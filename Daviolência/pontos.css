@@ -1,0 +1,39 @@
+* {
+    padding: 0;
+    margin: 0;
+    font-family: 'Times New Roman', Times, serif;
+    color: white;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: url("https://usagif.com/wp-content/uploads/gif/outerspace-58.gif");
+    background-size: cover;
+    background-position: center;
+}
+
+.container-resultado {
+    width: 550px;
+    padding: 30px;
+    border-radius: 25px;
+    border: 3px solid rgb(151, 26, 182);
+    background: rgba(0, 0, 0, 0.45);
+    box-shadow: 5px 10px 10px rgba(255, 255, 255, 0.5);
+
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    text-align: center;
+}
+
+.container-resultado h1 {
+    font-size: 2.5rem;
+    text-shadow: 0px 0px 10px rgb(180, 11, 223);
+}
+
+.container-resultado p {
+    font-size: 1.6rem;
+}
